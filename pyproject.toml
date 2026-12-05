@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bounty-vet"
+version = "0.1.0"
+description = "Score a GitHub bounty before you spend an hour on it."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "bounty-vet contributors" }]
+keywords = ["github", "bounty", "triage", "cli", "open-source"]
+classifiers = [
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+bountyvet = "bountyvet.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Firasbaganda69/bounty-vet"
+
+[tool.setuptools.packages.find]
+include = ["bountyvet*"]
