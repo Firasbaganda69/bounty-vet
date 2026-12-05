@@ -1,5 +1,7 @@
 # bounty-vet
 
+[![tests](https://github.com/Firasbaganda69/bounty-vet/actions/workflows/tests.yml/badge.svg)](https://github.com/Firasbaganda69/bounty-vet/actions/workflows/tests.yml)
+
 **Score a GitHub bounty before you spend an hour on it.**
 
 `bounty-vet` is a zero-dependency Python CLI that rates an open GitHub issue on the
